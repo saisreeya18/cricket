@@ -1,0 +1,48 @@
+body {
+    background: #f7fafc;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-image:url('Screenshot\ \(19\).png');
+    
+    background-size: cover;
+}
+
+
+.summary-container {
+    background: #fff;
+    padding: 40px 60px;
+    border-radius: 12px;
+    box-shadow: 0 8px 32px rgba(44, 62, 80, 0.12);
+    text-align: center;
+}
+
+#result {
+    color: #2ecc40;
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+#scoreline {
+    color: #2980b9;
+    font-size: 1.3rem;
+    margin-bottom: 40px;
+}
+
+#reset-btn {
+    background: #e74c3c;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 14px 32px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+#reset-btn:hover {
+    background: #c0392b;
+}
